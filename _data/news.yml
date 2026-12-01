@@ -1,3 +1,9 @@
+- img: aaai.png
+  year: 2026
+  month: December
+  category: Publication
+  description: "A paper accepted to AAAI 2027."
+
 - img: icml2023.png
   year: 2026
   month: October
